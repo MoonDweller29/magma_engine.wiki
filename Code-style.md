@@ -135,9 +135,7 @@ The standard header for a class is:
 /*======================= Description ========================*/ 
 ```
 
-```
 **@TODO : choose project name and namespace name**
-```
 
 Class names are written in **CamelCase**. 
 
