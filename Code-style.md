@@ -274,7 +274,7 @@ RenderWorld_portals.cpp
 
 Interface class names start with capital I and follow class naming conventions:
 
-```C
+```C++
 class IRenderWorld;
 ```
 ```
