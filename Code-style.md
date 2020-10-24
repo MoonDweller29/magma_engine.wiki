@@ -239,3 +239,45 @@ class DeclMD5 : public Decl {
     MD5Anim *       getEditableAnim( AnimHandle handle ); 
 };
 ```
+
+# File Names
+
+Each class should be in a separate source file unless it makes sense to group several smaller classes. The file name should be the same as the name of the class. (Upper/lower case is preserved.)
+class Winding; 
+
+files: 
+
+```
+Winding.cpp 
+Winding.h 
+```
+
+If a file does not contain class definition it should be named in camelCase starting with lower case letter.
+
+```
+testConfig.cpp
+```
+
+When a class spans across multiple files these files have a name that starts with the name of the class, followed by an underscore and a subsection name. 
+
+```C
+class RenderWorld; 
+```
+
+files: 
+
+```C
+RenderWorld_load.cpp 
+RenderWorld_demo.cpp 
+RenderWorld_portals.cpp
+``` 
+
+Interface class names start with capital I and follow class naming conventions:
+
+```C
+class IRenderWorld;
+```
+```
+IRenderWorld.h // public virtual IRenderWorld interface
+```
+
