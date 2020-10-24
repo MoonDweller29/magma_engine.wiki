@@ -1,7 +1,7 @@
 # Content
 * [General](https://github.com/MoonDweller29/vulkan_3d/wiki/Code-style#general)
 * [Classes](https://github.com/MoonDweller29/vulkan_3d/wiki/Code-style#classes)
-* [File name](https://github.com/MoonDweller29/vulkan_3d/wiki/Code-style#file-names)
+* [File names](https://github.com/MoonDweller29/vulkan_3d/wiki/Code-style#file-names)
 
 # General
 
