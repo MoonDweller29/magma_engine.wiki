@@ -8,7 +8,7 @@
 ## Tabulations and spacing
 
 Use real tabs that equal 4 spaces. No tab symbols are allowed!
-Unix style \n for new lines.
+Unix style `\n` for new lines.
 Special keywords-reminders to use in comment sections:
 
 ```C++
@@ -67,7 +67,7 @@ Function names start with an lower case:
 void function(); 
 ```
 
-In multi-word function names each word starts with an upper case (camelCase): 
+In multi-word function names each word starts with an upper case (**camelCase**): 
 
 ```C++
 void thisFunctionDoesSomething( void );
@@ -100,14 +100,14 @@ enum Contact {
 
 Minimize the amount of preprocessor directives as much as possible!
 Use constexpr whenever possible.
-Defined names use all UPPER_CASE characters.
+Defined names use all **UPPER_CASE** characters.
 Multiple words are separated with an underscore.
 
 ```C++
 #define SIDE_FRONT 0 
 ```
 
-Use ‘const’ as much as possible. 
+Use `const` as much as possible. 
 
 Use: 
 
@@ -124,7 +124,7 @@ int const *p;
 ```
 
 Use unique_ptr whenever it is possible instead of raw pointers.
-Else use shared_ptr + weak_ptr.
+Else use `shared_ptr` + `weak_ptr`.
 Else raw pointers.
 
 # Classes
@@ -132,19 +132,20 @@ Else raw pointers.
 The standard header for a class is: 
 
 ```C++
-/* =============================================================================== Description =============================================================================== 
-*/ 
+/*======================= Description ========================*/ 
 ```
 
-```@TODO : choose project name and namespace name```
+```
+**@TODO : choose project name and namespace name**
+```
 
-Class names are written in CamelCase. 
+Class names are written in **CamelCase**. 
 
 ```C++
 class Vec3;
 ```
 
-Class variables have the same naming convention as variables (snake_case).
+Class variables have the same naming convention as variables (**snake_case**).
 Class variables start with an underscore (‘_’) prefix.
 For POD data types use struct keyword and name members without underscore prefix
 
@@ -203,11 +204,11 @@ Ordering of class variables and methods should be as follows:
 
 This allows the public interface to be easily found at the beginning of the class. 
 
-Always make class methods ‘const’ when they do not modify any class variables. 
+Always make class methods `const` when they do not modify any class variables. 
 
-Avoid use of ‘const_cast’. When object needs to be modified, but only const versions are accessible, create a function that clearly gives an editable version of the object. This keeps the control of the ‘const-ness’ in the hands of the object and not the user. 
+Avoid use of `const_cast`. When object needs to be modified, but only const versions are accessible, create a function that clearly gives an editable version of the object. This keeps the control of the `const-ness` in the hands of the object and not the user. 
 
-Return ‘const’ objects unless the general usage of the object is to change its state. For example, media objects like idDecls should be const to a majority of the code, while idEntity objects tend to have their state modified by a variety of systems, and so are ok to leave non-const. 
+Return `const` objects unless the general usage of the object is to change its state. For example, media objects like idDecls should be const to a majority of the code, while idEntity objects tend to have their state modified by a variety of systems, and so are ok to leave non-const. 
 
 
 Function overloading should be avoided in cases when it can shoot your leg. For example, instead of: 
@@ -254,7 +255,7 @@ Winding.cpp
 Winding.h 
 ```
 
-If a file does not contain class definition it should be named in camelCase starting with lower case letter.
+If a file does not contain class definition it should be named in **camelCase** starting with lower case letter.
 
 ```
 testConfig.cpp
