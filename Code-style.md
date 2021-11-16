@@ -79,10 +79,10 @@ The standard header for functions is:
 /* ==================== FunctionName Description ==================== */ 
 ```
 
-Variable names and class members are in snake_case.
+Variable names and class members are in camelCase.
 
 ```C++
-float var_name;
+float varName;
 ```
 
 Enum names as Class names. 
@@ -143,7 +143,7 @@ Class names are written in **CamelCase**.
 class Vec3;
 ```
 
-Class variables have the same naming convention as variables (**snake_case**).
+Class variables have the same naming convention as variables (**camelCase**).
 Class variables start with an underscore (‘_’) prefix.
 For POD data types use struct keyword and name members without underscore prefix
 
